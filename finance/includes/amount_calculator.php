@@ -1,4 +1,4 @@
-<!-- Compact Floating Pop-up Amount Calculator -->
+<!-- Compact Floating Pop-up Calculator -->
 <div id="miniCalcPopup" class="card shadow-lg border-0" style="display:none; position:fixed; z-index:2000; width:240px;">
     <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center py-2 px-3">
         <span class="small fw-bold"><i class="bi bi-calculator me-1"></i>Calculator</span>
